@@ -1,0 +1,4 @@
+.env
+data/inquiries.jsonl
+node_modules/
+tools/generated/

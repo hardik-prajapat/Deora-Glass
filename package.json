@@ -1,0 +1,14 @@
+{
+  "name": "deora-glass-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deora Glass catalog and project enquiry storefront",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test",
+    "render": "node tools/render-scenes.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
