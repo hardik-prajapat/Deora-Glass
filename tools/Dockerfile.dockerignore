@@ -1,0 +1,13 @@
+**
+!server.mjs
+!package.json
+!data/
+data/**
+!data/catalog.json
+!data/services.json
+!public/
+!public/**
+!tools/
+tools/**
+!tools/Dockerfile
+!tools/Dockerfile.dockerignore

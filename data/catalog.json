@@ -1,0 +1,58 @@
+{
+  "categories": [
+    { "id": "architectural", "name": "Architectural Glass", "description": "Clarity and control for building envelopes.", "image": "category-architectural.webp" },
+    { "id": "safety", "name": "Safety Glass", "description": "Strength for demanding applications.", "image": "category-safety.webp" },
+    { "id": "decorative", "name": "Decorative Glass", "description": "Texture, privacy and visual character.", "image": "category-decorative.webp" },
+    { "id": "mirrors", "name": "Mirror Glass", "description": "Reflective finishes for refined interiors.", "image": "category-mirrors.webp" }
+  ],
+  "products": [
+    {
+      "id": "clear-float", "name": "Clear Float Glass", "category": "architectural", "type": "Float",
+      "image": "clear.webp", "appearance": "clear", "thickness": "Typically 4–12 mm", "finish": "Smooth, transparent",
+      "description": "A versatile, transparent glass with a smooth surface and clear sightlines for everyday architectural applications.",
+      "applications": ["Windows", "Partitions", "Display glazing"]
+    },
+    {
+      "id": "solar-control", "name": "Solar Control Glass", "category": "architectural", "type": "Coated",
+      "image": "solar.webp", "appearance": "solar", "thickness": "Typically 6–12 mm", "finish": "Solar-control coating",
+      "description": "Coated glass designed to manage solar heat and glare while maintaining daylight and a clean façade appearance.",
+      "applications": ["Façades", "Commercial glazing", "Windows"]
+    },
+    {
+      "id": "toughened", "name": "Toughened Glass", "category": "safety", "type": "Heat-treated",
+      "image": "toughened.webp", "appearance": "toughened", "thickness": "Typically 5–12 mm", "finish": "Heat-treated, polished edge",
+      "description": "Heat-treated safety glass for applications that need greater strength. Final thickness and suitability depend on the project design.",
+      "applications": ["Doors", "Shower enclosures", "Partitions"]
+    },
+    {
+      "id": "laminated", "name": "Laminated Glass", "category": "safety", "type": "Interlayer",
+      "image": "laminated.webp", "appearance": "laminated", "thickness": "Project specific", "finish": "Bonded glass layers",
+      "description": "Two or more glass layers bonded with an interlayer that helps retain fragments if the glass breaks.",
+      "applications": ["Balustrades", "Skylights", "Façades"]
+    },
+    {
+      "id": "fluted", "name": "Fluted Glass", "category": "decorative", "type": "Textured",
+      "image": "fluted.webp", "appearance": "fluted", "thickness": "Typically 5–10 mm", "finish": "Vertical ribbed texture",
+      "description": "A ribbed decorative surface that diffuses views and creates a rhythmic play of light and shadow.",
+      "applications": ["Cabinetry", "Interior partitions", "Feature doors"]
+    },
+    {
+      "id": "frosted", "name": "Frosted Glass", "category": "decorative", "type": "Acid-etched",
+      "image": "frosted.webp", "appearance": "frosted", "thickness": "Typically 4–12 mm", "finish": "Matte, translucent",
+      "description": "A soft, translucent finish that lets light pass through while helping create visual privacy.",
+      "applications": ["Office partitions", "Bathrooms", "Interior doors"]
+    },
+    {
+      "id": "silver-mirror", "name": "Silver Mirror", "category": "mirrors", "type": "Silvered",
+      "image": "silver.webp", "appearance": "silver", "thickness": "Typically 3–6 mm", "finish": "Silver reflective backing",
+      "description": "A classic reflective mirror with a neutral appearance for walls, furniture and interior details.",
+      "applications": ["Vanities", "Feature walls", "Wardrobes"]
+    },
+    {
+      "id": "bronze-mirror", "name": "Bronze Mirror", "category": "mirrors", "type": "Tinted",
+      "image": "bronze.webp", "appearance": "bronze", "thickness": "Typically 4–6 mm", "finish": "Bronze reflective tint",
+      "description": "A warm bronze-toned mirror that adds depth and a distinctive finish to interior surfaces.",
+      "applications": ["Decorative walls", "Hospitality interiors", "Furniture"]
+    }
+  ]
+}

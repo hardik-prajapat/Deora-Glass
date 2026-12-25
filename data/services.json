@@ -1,0 +1,5 @@
+[
+  { "id": "consultation", "name": "Project Consultation", "icon": "ruler", "description": "Discuss your drawings, dimensions and design goals to identify suitable glass options." },
+  { "id": "cutting", "name": "Custom Cutting & Finishing", "icon": "layers", "description": "Enquire about made-to-measure panels, polished edges and finishing requirements." },
+  { "id": "installation", "name": "Glazing & Installation", "icon": "build", "description": "Plan your glazing requirements for partitions, doors, mirrors and architectural projects." }
+]
